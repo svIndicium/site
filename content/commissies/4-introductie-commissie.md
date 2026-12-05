@@ -1,6 +1,9 @@
 ---
-title: 'Introductie Commissie'
-imgUrl: '/assets/introkamp/1.jpg'
+title: Introductie Commissie
+description: |-
+  Voor alle eerstejaars organiseren wij de voor het begin van het jaar een introductiekamp, waar wij samen met een aantal
+  oudere jaars een gezellig week(end) organiseren.
+imgUrl: ''
 order: 4
 ---
 

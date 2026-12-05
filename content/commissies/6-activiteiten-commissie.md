@@ -1,6 +1,7 @@
 ---
-title: 'Activiteiten Commissie'
-imgUrl: '/assets/images/bowlen.jpg'
+title: Activiteiten Commissie
+description: Gedurende het jaar worden er door de ActieCom activiteiten geregeld zoals o.a. borrels en sportieve activiteiten.
+imgUrl: ''
 order: 6
 ---
 
