@@ -6,6 +6,8 @@ const props = defineProps<{
 const code = props.error?.statusCode ?? 500;
 const message = props.error?.message || 'Er ging iets mis';
 
+usePageMetaSeo(code === 404 ? 'error-404' : 'error-500', code === 404 ? 'Pagina niet gevonden' : 'Er ging iets mis');
+
 const handleBack = () => clearError({ redirect: '/' });
 </script>
 

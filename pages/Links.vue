@@ -8,8 +8,16 @@ import { useRouter } from 'vue-router';
 
 const router = useRouter();
 
+const linksQuery = useAsyncData('links', () => queryCollection('links').first());
+
+usePageSeo(() => linksQuery.data.value?.title, {
+  description: () => linksQuery.data.value?.description,
+  ogTitle: () => linksQuery.data.value?.seo?.title,
+  ogDescription: () => linksQuery.data.value?.seo?.ogDescription,
+});
+
 // Query links collection
-const { data: linksData } = await useAsyncData('links', () => queryCollection('links').first());
+const { data: linksData } = await linksQuery;
 const content = linksData.value?.links || [];
 
 // Nuxt Studio resolves the document to edit from a `[data-content-id]` marker in the

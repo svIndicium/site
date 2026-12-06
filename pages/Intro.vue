@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue';
 
+usePageMetaSeo('intro', 'Introductiekamp');
+
 const imageUrl = ref('/assets/images/intro2023lowres.webp');
 
 onMounted(() => {

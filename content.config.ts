@@ -1,6 +1,20 @@
 import { defineContentConfig, defineCollection, property } from '@nuxt/content';
 import { z } from 'zod';
 
+// We override Nuxt Content's default SEO config with our own. It is mostly meant for OpenGraph configurations. The true SEO is done with the page description field.
+const seo = z.object({
+  title: property(z.string().optional()).editor({
+    label: 'OpenGraph title',
+    description: 'Optioneel. Overschrijft de og:title voor een titel speciaal voor sociale media kaartjes. Laat leeg om paginatitel daarvoor te gebruiken.',
+  }),
+  ogDescription: property(z.string().max(200).optional()).editor({
+    input: 'textarea',
+    label: 'OpenGraph beschrijving',
+    description:
+      'Optioneel. Langere beschrijving voor sociale media kaartjes. Max 200 characters. Valt terug naar paginabeschrijving als het leeg is.',
+  }),
+});
+
 // Collection schemas validate frontmatter, type query results, and drive Nuxt Studio's Form Editor.
 //
 // Two collection kinds:
@@ -38,6 +52,7 @@ export default defineContentConfig({
           label: 'Description',
           description: 'Shown in search results and social shares',
         }),
+        seo,
       }),
     }),
 
@@ -52,6 +67,7 @@ export default defineContentConfig({
           label: 'Description',
           description: 'Shown in search results and social shares',
         }),
+        seo,
       }),
     }),
 
@@ -60,10 +76,35 @@ export default defineContentConfig({
       source: 'contact.yml',
       type: 'data',
       schema: z.object({
+        title: property(z.string()).editor({
+          label: 'Title',
+          description: 'Browser title and og:title fallback.',
+        }),
+        description: property(z.string()).editor({
+          input: 'textarea',
+          label: 'Description',
+          description: 'Shown in search results',
+        }),
+        seo,
         address: z.string(), // full address
         mapsUrl: z.string(), // Google Maps link to the address
         room: z.string(), // room number, e.g. 'HL15-4.092'
         kvk: z.string(), // Chamber of Commerce (KvK) number
+      }),
+    }),
+
+    // Partners page metadata (`/partners`) details (pages/partners/index.vue).
+    partnersMeta: defineCollection({
+      source: 'partners/index.yml',
+      type: 'data',
+      schema: z.object({
+        title: z.string(),
+        description: property(z.string()).editor({
+          input: 'textarea',
+          label: 'Description',
+          description: 'Shown in search results',
+        }),
+        seo,
       }),
     }),
 
@@ -94,6 +135,16 @@ export default defineContentConfig({
       source: 'links.yml',
       type: 'data',
       schema: z.object({
+        title: property(z.string()).editor({
+          label: 'Title',
+          description: 'Browser title and og:title fallback.',
+        }),
+        description: property(z.string()).editor({
+          input: 'textarea',
+          label: 'Description',
+          description: 'Shown in search results',
+        }),
+        seo,
         links: property(
           z.array(
             property(
@@ -123,6 +174,25 @@ export default defineContentConfig({
           label: 'Links',
           description: 'One card per entry',
         }),
+      }),
+    }),
+
+    // Metadata for pages that have no content document of their own. Each file
+    // is one page, keyed by its filename (`content/page-meta/<key>.yml`).
+    pageMeta: defineCollection({
+      source: 'page-meta/*.yml',
+      type: 'data',
+      schema: z.object({
+        title: property(z.string()).editor({
+          label: 'Title',
+          description: 'Browser title and og:title fallback.',
+        }),
+        description: property(z.string()).editor({
+          input: 'textarea',
+          label: 'Description',
+          description: 'Shown in search results and used as og:description fallback.',
+        }),
+        seo,
       }),
     }),
 
@@ -158,6 +228,7 @@ export default defineContentConfig({
       schema: z.object({
         slug: z.string().optional(), // partner page slug (index files only)
         title: z.string(),
+        seo: seo.optional(), // partner pages only; job offers have no SEO metadata
         tier: z.enum(['main', 'premium', 'regular']).optional(), // partner tier
         partnerSlug: z.string().optional(), // job offer: links the offer to its partner slug
         imgUrl: z.string().optional(), // partner logo (light theme)

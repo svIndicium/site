@@ -45,17 +45,22 @@ export default defineNuxtConfig({
       charset: 'utf-8',
       viewport: 'width=device-width, initial-scale=1',
       htmlAttrs: { lang: 'nl' },
-      title: 'Indicium',
+      // Every page sets its own title through useSeoMeta. The template lives
+      // here (instead of stamping document.title from a router hook) so the
+      // title is already correct in the prerendered HTML and stays correct on
+      // client-side navigation. `title` is the fallback for the SPA 200/404
+      // shells, which have no page-level title.
+      title: 'Studievereniging',
+      titleTemplate: '%s - Indicium',
       meta: [
         { name: 'description', content: 'Wij zijn dé studievereniging voor HBO-ICT van Hogeschool Utrecht' },
         // Open Graph
         { property: 'og:site_name', content: 'Studievereniging Indicium' },
         { property: 'og:title', content: 'Studievereniging Indicium' },
         { property: 'og:description', content: 'Dé studievereniging voor HBO-ICT van Hogeschool Utrecht' },
-        { property: 'og:url', content: 'https://svindicium.nl/' },
         { property: 'og:type', content: 'website' },
         { property: 'og:image', content: 'https://svindicium.nl/og-logo.png' },
-        { property: 'og:image:alt', content: 'Indicium' },
+        { property: 'og:image:alt', content: 'Indicium logo' },
         // Twitter / X
         { name: 'twitter:card', content: 'summary_large_image' },
       ],
@@ -103,6 +108,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       agendaApiKey: '',
+      siteUrl: 'https://svindicium.nl',
     },
   },
 

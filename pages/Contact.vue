@@ -1,10 +1,13 @@
 <script setup lang="ts">
-useSeoMeta({
-  title: 'Contact',
-  description: 'Contactgegevens van Studievereniging Indicium',
+const contactQuery = useAsyncData('contact', () => queryCollection('contact').first());
+
+usePageSeo(() => contactQuery.data.value?.title, {
+  description: () => contactQuery.data.value?.description,
+  ogTitle: () => contactQuery.data.value?.seo?.title,
+  ogDescription: () => contactQuery.data.value?.seo?.ogDescription,
 });
 
-const { data: contactData } = await useAsyncData('contact', () => queryCollection('contact').first());
+const { data: contactData } = await contactQuery;
 
 const contact = computed(() => contactData.value || {});
 </script>

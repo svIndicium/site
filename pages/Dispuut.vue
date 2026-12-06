@@ -1,4 +1,6 @@
 <script setup lang="ts">
+usePageMetaSeo('dispuut', 'Dispuut');
+
 const { data: disputen } = await useAsyncData('dispuut', () => queryCollection('dispuut').all());
 </script>
 
