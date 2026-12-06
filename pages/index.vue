@@ -1,8 +1,9 @@
 <script setup lang="ts">
 const homeData = useAsyncData('home', () => queryCollection('home').first());
 
-usePageSeo('Studievereniging HBO-ICT', {
+usePageSeo(() => homeData.data.value?.title, {
   description: () => homeData.data.value?.description,
+  ogTitle: () => homeData.data.value?.seo?.title,
   ogDescription: () => homeData.data.value?.seo?.ogDescription,
 });
 

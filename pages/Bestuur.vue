@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Bestuur');
+usePageMetaSeo('bestuur', 'Bestuur');
 
 // The current board is derived: the newest one (highest boardNumber), so
 // editors never maintain an isCurrent flag.

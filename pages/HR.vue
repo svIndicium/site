@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Huishoudelijk Reglement');
+usePageMetaSeo('hr', 'Huishoudelijk Reglement');
 </script>
 
 <template>

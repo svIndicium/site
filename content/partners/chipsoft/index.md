@@ -1,14 +1,12 @@
 ---
 title: ChipSoft
 description: ChipSoft is toonaangevend in zorg-ICT en helpt zorginstellingen met het HiX-systeem.
-seo:
-  ogDescription: >-
-    ChipSoft is toonaangevend in zorg-ICT en helpt zorginstellingen met het geïntegreerde HiX-systeem om efficiënter te
-    werken, gegevens beter te delen en de patiënt meer regie te geven.
 featured: false
 imgUrl: ChipSoft-light.svg
 imgUrlDark: ChipSoft-white.svg
 order: 1
+seo:
+  ogDescription: ChipSoft is toonaangevend in zorg-ICT en helpt zorginstellingen met het geïntegreerde HiX-systeem om efficiënter te werken, gegevens beter te delen en de patiënt meer regie te geven.
 slug: chipsoft
 tier: premium
 url: https://www.chipsoft.com/nl-NL/
@@ -23,10 +21,9 @@ Met gepassioneerde developers en consultants, die stuk voor stuk hart hebben voo
 
 Met HiX als totaaloplossing voor de zorg zijn zorginstellingen van allerlei omvang altijd klaar voor nu én voor de toekomst. Daarin spelen digitale samenwerking en gegevensuitwisseling tussen alle partijen rondom de patiënt een steeds grotere rol.
 
-Help jij graag mee de zorg verbeteren met slimme ICT? Stuur dan een mail naar <recruitment@chipsoft.com>.
+Help jij graag mee de zorg verbeteren met slimme ICT? Stuur dan een mail naar [recruitment@chipsoft.com](mailto:recruitment@chipsoft.com).
 
 - **Facebook**: <https://www.facebook.com/chipsoftbv/>
 - **LinkedIn**: <https://www.linkedin.com/company/chipsoft/>
 - **Instagram**: <https://www.instagram.com/chipsoftnederland/>
 - **Website**: [Werken bij ChipSoft](https://www.chipsoft.com/nl-NL/werken-bij)
-

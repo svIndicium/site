@@ -1,8 +1,9 @@
 <script setup lang="ts">
 const contactQuery = useAsyncData('contact', () => queryCollection('contact').first());
 
-usePageSeo('Contact', {
+usePageSeo(() => contactQuery.data.value?.title, {
   description: () => contactQuery.data.value?.description,
+  ogTitle: () => contactQuery.data.value?.seo?.title,
   ogDescription: () => contactQuery.data.value?.seo?.ogDescription,
 });
 

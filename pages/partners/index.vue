@@ -6,6 +6,7 @@ const partnersMetaQuery = useAsyncData('partnersMeta', () => queryCollection('pa
 
 usePageSeo(() => partnersMetaQuery.data.value?.title, {
   description: () => partnersMetaQuery.data.value?.description,
+  ogTitle: () => partnersMetaQuery.data.value?.seo?.title,
   ogDescription: () => partnersMetaQuery.data.value?.seo?.ogDescription,
 });
 

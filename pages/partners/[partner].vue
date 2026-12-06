@@ -16,6 +16,7 @@ const jobOffersData = useAsyncData(`partner-jobs-${slug}`, () =>
 usePageSeo(() => partnerData.data.value?.title, {
   description: () =>
     partnerData.data.value?.description || `Informatie over ${partnerData.data.value?.title || 'deze partner'}`,
+  ogTitle: () => partnerData.data.value?.seo?.title,
   ogDescription: () => partnerData.data.value?.seo?.ogDescription,
 });
 

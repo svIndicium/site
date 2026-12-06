@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Statuten');
+usePageMetaSeo('statuten', 'Statuten');
 </script>
 
 <template>

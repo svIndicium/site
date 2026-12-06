@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, reactive, ref } from 'vue';
 
-usePageSeo('Playground');
+usePageMetaSeo('playground', 'Playground');
 import ContentCard from '~/components/ContentCard.vue';
 import LinkCard from '~/components/LinkCard.vue';
 import JobOffers from '~/components/JobOffers.vue';

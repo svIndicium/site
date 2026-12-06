@@ -10,8 +10,9 @@ const router = useRouter();
 
 const linksQuery = useAsyncData('links', () => queryCollection('links').first());
 
-usePageSeo('Links', {
+usePageSeo(() => linksQuery.data.value?.title, {
   description: () => linksQuery.data.value?.description,
+  ogTitle: () => linksQuery.data.value?.seo?.title,
   ogDescription: () => linksQuery.data.value?.seo?.ogDescription,
 });
 

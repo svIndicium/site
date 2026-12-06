@@ -1,14 +1,12 @@
 ---
 title: Axians
 description: Axians is het ICT-merk van VINCI Energies en biedt innovatieve oplossingen met menselijke aandacht.
-seo:
-  ogDescription: >-
-    Axians is het ICT-merk van VINCI Energies en staat voor innovatie, samenwerking en digitale transformatie. Kleine
-    teams combineren vrijheid met de kracht van een groot netwerk en menselijke aandacht.
 featured: false
 imgUrl: axians.png
 imgUrlDark: axians-white.png
 order: 2
+seo:
+  ogDescription: Axians is het ICT-merk van VINCI Energies en staat voor innovatie, samenwerking en digitale transformatie. Kleine teams combineren vrijheid met de kracht van een groot netwerk en menselijke aandacht.
 slug: axians
 tier: regular
 url: https://werkenbijaxians.nl/vacatures?o=0&n=10&of=8493711&of=8492697&f=902&hl=0&hh=40#vacancy-overview

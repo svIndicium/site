@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Privacyreglement');
+usePageMetaSeo('privacyreglement', 'Privacyreglement');
 </script>
 
 <template>

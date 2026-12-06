@@ -2,6 +2,7 @@
 title: Gezocht!
 description: Indicium zoekt een hoofdpartner. Wil jouw bedrijf de studievereniging van HBO-ICT-studenten ondersteunen?
 seo:
+  title: ''
   ogDescription: >-
     Indicium zoekt een hoofdpartner! Wil jouw bedrijf de studievereniging van HBO-ICT-studenten in Utrecht
     ondersteunen? Neem contact op via secretaris@indicium.hu.

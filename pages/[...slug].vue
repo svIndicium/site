@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Pagina niet gevonden');
+usePageMetaSeo('not-found', 'Pagina niet gevonden');
 
 const excuses = [
   'Sorry. Het was dit of een tentamen en het is het allebei niet geworden',

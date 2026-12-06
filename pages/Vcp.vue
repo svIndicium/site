@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Vertrouwenscontactpersonen');
+usePageMetaSeo('vcp', 'Vertrouwenscontactpersonen');
 
 const { data: vcpMembers } = await useAsyncData('vcp', () => queryCollection('vcp').order('order', 'ASC').all());
 
