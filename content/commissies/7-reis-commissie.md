@@ -1,6 +1,9 @@
 ---
-title: 'Reis Commissie'
-imgUrl: '/assets/images/reiscom.jpg'
+title: Reis Commissie
+description: |-
+  Elk jaar organiseren wij reizen naar beurzen en of activiteiten in het buitenland. Hier is het natuurlijk noodazakelijk
+  om een hoop dingen te regelen.
+imgUrl: ''
 order: 7
 ---
 
