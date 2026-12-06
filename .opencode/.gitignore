@@ -1,0 +1,13 @@
+# BEGIN indicium-marketplace (managed; static)
+skills/
+commands/backlog.md
+commands/create-pr.md
+commands/estimate.md
+commands/finish-issue.md
+commands/handle-review.md
+commands/review-branch.md
+commands/scrum.md
+commands/start-issue.md
+agents/reviewer.md
+marketplace.lock.json
+# END indicium-marketplace

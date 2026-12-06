@@ -41,3 +41,6 @@ dist/
 !.env.example  # Keep env.example for reference
 nul
 .wrangler/*
+
+# Local AI/migration scratch (never committed)
+/tmp/

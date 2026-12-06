@@ -1,4 +1,13 @@
 {
-  "source": "svIndicium/agent-marketplace#v0.2.4",
-  "enabled": ["internal/workflow"]
+  "version": 2,
+  "marketplaces": [
+    {
+      "id": "internal",
+      "source": "svIndicium/agent-marketplace",
+      "trusted": true
+    }
+  ],
+  "packages": [
+    "internal/workflow@latest"
+  ]
 }

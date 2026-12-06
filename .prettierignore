@@ -12,3 +12,7 @@ yarn.lock
 # Build artifacts
 *.min.js
 *.min.css
+
+# Marketplace-managed content and repo-owned skills
+.opencode/
+.agents/skills/
