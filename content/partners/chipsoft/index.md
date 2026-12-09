@@ -21,10 +21,9 @@ Met gepassioneerde developers en consultants, die stuk voor stuk hart hebben voo
 
 Met HiX als totaaloplossing voor de zorg zijn zorginstellingen van allerlei omvang altijd klaar voor nu én voor de toekomst. Daarin spelen digitale samenwerking en gegevensuitwisseling tussen alle partijen rondom de patiënt een steeds grotere rol.
 
-Help jij graag mee de zorg verbeteren met slimme ICT? Stuur dan een mail naar <recruitment@chipsoft.com>.
+Help jij graag mee de zorg verbeteren met slimme ICT? Stuur dan een mail naar [recruitment@chipsoft.com](mailto:recruitment@chipsoft.com).
 
 - **Facebook**: <https://www.facebook.com/chipsoftbv/>
 - **LinkedIn**: <https://www.linkedin.com/company/chipsoft/>
 - **Instagram**: <https://www.instagram.com/chipsoftnederland/>
 - **Website**: [Werken bij ChipSoft](https://www.chipsoft.com/nl-NL/werken-bij)
-
