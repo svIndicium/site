@@ -4,7 +4,6 @@ description: |-
   Wil jij meehelpen de zorg te verbeteren, maar zie jij jezelf niet direct aan het bed van een patiënt staan? Neem dan
   eens een kijkje bij ChipSoft.
 featured: false
-hideOnHomepage: false
 imgUrl: ChipSoft-light.svg
 imgUrlDark: ChipSoft-white.svg
 order: 1

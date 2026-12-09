@@ -1,9 +1,9 @@
 <script setup lang="ts">
 const { mainPartner, premiumPartners, regularPartners } = usePartners();
 
-// Partners flagged `hideOnHomepage` (e.g. the TBA placeholder) stay on /partners
+// Partners with the slug `hoofdparnter-tba` stay on /partners
 // but are left out of the homepage carousel and its partner count.
-const isHomepagePartner = (partner: { hideOnHomepage?: boolean }) => !partner.hideOnHomepage;
+const isHomepagePartner = (partner: { slug?: string }) => partner.slug !== "hoofdpartner-tba";
 
 const mainPartners = computed(() =>
   mainPartner.value && isHomepagePartner(mainPartner.value) ? [mainPartner.value] : [],
