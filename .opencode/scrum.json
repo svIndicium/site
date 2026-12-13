@@ -1,5 +1,6 @@
 {
   "baseBranch": "develop",
+  "ticketPrefix": "IS",
   "checks": [
     { "name": "lint", "command": "pnpm exec eslint .", "when": "always" },
     { "name": "test", "command": "pnpm test", "when": "always" }

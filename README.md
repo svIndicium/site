@@ -90,9 +90,14 @@ voordat je ze merge. Taze respecteert ook `pnpm-workspace.yaml` instellingen zoa
 
 ## 🤝 Bijdragen
 
-Contributie is welkom! Voor grote wijzigingen, open eerst een issue om te bespreken wat je wilt veranderen. We gebruiken
-git-flow, dus gebruik graag `feature/branchnaam` en laat je merge target `development` zijn. Dan maken wij later een
-release op main.
+Contributie is welkom! Voor grotere wijzigingen, open eerst een issue om te bespreken wat je wilt veranderen.
+
+We werken met ticket-key branches vanaf `develop`. Maak een branch als `IS-<issue>-<korte-naam>` (bijvoorbeeld
+`IS-42-passkey-login`), commit je wijzigingen en open een pull request terug naar `develop`. Een mens beoordeelt de
+wijziging en merget de PR; er wordt niet direct naar `develop` gepusht.
+
+Kleine contentwijzigingen — tekst, afbeeldingen of een evenement — kun je ook via Nuxt Studio doen. Pas de content aan,
+controleer de preview en open daarna een pull request naar `develop`.
 
 ## 📄 Licentie
 
